@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MySite — Responsive Animated Landing Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MySite</a>
+        <!-- Hamburger Menu -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (Animated Carousel) -->
+    <header id="home">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://picsum.photos/1600/800?1" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption d-none d-md-block animate-caption">
+              <h1 class="fw-bold">Welcome to MySite</h1>
+              <p>Modern responsive landing page built with Bootstrap 5</p>
+              <a href="#services" class="btn btn-light btn-lg mt-3">Explore Services</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1600/800?2" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption d-none d-md-block animate-caption">
+              <h1 class="fw-bold">Our Services</h1>
+              <p>Beautiful layouts built with Bootstrap 5</p>
+              <a href="#portfolio" class="btn btn-light btn-lg mt-3">View Portfolio</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1600/800?3" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption d-none d-md-block animate-caption">
+              <h1 class="fw-bold">Contact Us</h1>
+              <p>Get in touch with us today</p>
+              <a href="#contact" class="btn btn-light btn-lg mt-3">Contact Now</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Our Services</h2>
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <div class="card h-100 shadow-sm p-4 hover-card">
+              <div class="mb-3"><img src="https://img.icons8.com/ios-filled/64/000000/rocket.png" alt="Fast" /></div>
+              <h5 class="card-title">Fast Performance</h5>
+              <p class="card-text">Lightning-fast websites that perform smoothly on all devices.</p>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <div class="card h-100 shadow-sm p-4 hover-card">
+              <div class="mb-3"><img src="https://img.icons8.com/ios-filled/64/000000/design.png" alt="Design" /></div>
+              <h5 class="card-title">Modern Design</h5>
+              <p class="card-text">Beautiful, modern, and responsive layouts built with Bootstrap 5.3.</p>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <div class="card h-100 shadow-sm p-4 hover-card">
+              <div class="mb-3"><img src="https://img.icons8.com/ios-filled/64/000000/settings.png" alt="Customizable" /></div>
+              <h5 class="card-title">Customizable</h5>
+              <p class="card-text">Easily tweak colors, fonts, and layouts to match your brand identity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6"><img src="https://picsum.photos/seed/about/600/400" class="img-fluid rounded shadow hover-card" alt="About Us"></div>
+          <div class="col-md-6">
+            <h2 class="fw-bold mb-3">About Us</h2>
+            <p class="lead">We are passionate about creating beautiful, responsive websites using the latest web technologies and Bootstrap framework.</p>
+            <p>From small startups to large companies, we provide scalable solutions that look amazing on all devices.</p>
+            <a href="#contact" class="btn btn-primary mt-3">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Our Work</h2>
+        <div class="row g-4">
+          <div class="col-md-4 hover-card"><img src="https://picsum.photos/seed/portfolio1/400/300" class="img-fluid rounded shadow-sm" alt="Project 1"></div>
+          <div class="col-md-4 hover-card"><img src="https://picsum.photos/seed/portfolio2/400/300" class="img-fluid rounded shadow-sm" alt="Project 2"></div>
+          <div class="col-md-4 hover-card"><img src="https://picsum.photos/seed/portfolio3/400/300" class="img-fluid rounded shadow-sm" alt="Project 3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">What Our Clients Say</h2>
+        <div class="row g-4">
+          <div class="col-md-4 text-center hover-card">
+            <div class="card shadow-sm p-4">
+              <p>"Amazing work! Our website is now fast and beautiful."</p>
+              <h6 class="fw-bold mb-0">John Doe</h6>
+              <small>CEO, Company A</small>
+            </div>
+          </div>
+          <div class="col-md-4 text-center hover-card">
+            <div class="card shadow-sm p-4">
+              <p>"Professional, responsive, and great attention to detail."</p>
+              <h6 class="fw-bold mb-0">Jane Smith</h6>
+              <small>Founder, Startup B</small>
+            </div>
+          </div>
+          <div class="col-md-4 text-center hover-card">
+            <div class="card shadow-sm p-4">
+              <p>"Highly recommend for modern, clean web design."</p>
+              <h6 class="fw-bold mb-0">Alex Johnson</h6>
+              <small>Manager, Company C</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Contact Us</h2>
+        <form class="mx-auto" style="max-width: 600px;">
+          <div class="mb-3"><label for="name" class="form-label">Name</label><input type="text" class="form-control" id="name" placeholder="Your Name"></div>
+          <div class="mb-3"><label for="email" class="form-label">Email</label><input type="email" class="form-control" id="email" placeholder="Your Email"></div>
+          <div class="mb-3"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" rows="4" placeholder="Your Message"></textarea></div>
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      &copy; 2025 MySite. All rights reserved.
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+    
